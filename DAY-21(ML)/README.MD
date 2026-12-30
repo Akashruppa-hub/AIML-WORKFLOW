@@ -1,1 +1,5 @@
+## HYPERPARAMS FINE TUNING (TO SELECT THE BEST HYPER PARAMS)
+
+-  GridSearchCV
+- RandomizedSearchCV
 
