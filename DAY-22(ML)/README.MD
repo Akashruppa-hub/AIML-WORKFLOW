@@ -1,5 +1,5 @@
 ## REGULARIZATION 
 
-- L1 (LASO)
+- L1 (LASSO)
 
 - L2 (RIDGE)
