@@ -1,4 +1,4 @@
 ## LINEAR-REGRESSION
 
--- SCIKIT_LEARN - MAKE_PIPLIME
+- make_pipeline(scikit)
 
